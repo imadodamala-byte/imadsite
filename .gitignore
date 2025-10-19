@@ -1,0 +1,6 @@
+# Ignore system files and editor files
+AppData/
+.vscode/
+Thumbs.db
+node_modules/
+*.log
